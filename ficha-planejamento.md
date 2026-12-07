@@ -30,3 +30,11 @@ Sou estudante de Jornalismo e tenho interesse em contar histórias por meio de r
 - Trabalhos em grupo devem creditar os coautores.
 - Não publicar documentos de terceiros, dados pessoais ou arquivos de aula que não sejam produtos finais.
 - Conferir autorização/direito de uso de todas as imagens antes de tornar o repositório público.
+
+
+## Publicação do portfólio
+
+- Plataforma: GitHub Pages.
+- Repositório público: https://github.com/pedromorandi-netizen/Portif-lio
+- Endereço do site: https://pedromorandi-netizen.github.io/Portif-lio/
+- Status: publicado e acessível pela internet.
