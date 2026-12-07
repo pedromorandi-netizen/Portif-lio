@@ -1,19 +1,45 @@
 # Registro de prompts e commits — Portfólio digital
 
-Atualize este registro com os pedidos realmente enviados ao GitHub Copilot no VS Code e com os commits efetivamente realizados. Não registre como feito um ajuste que ainda não foi executado no GitHub.
+## 1. Processo de desenvolvimento
 
-| Etapa | Modo | Prompt / ajuste | Mensagem sugerida para o commit | Status |
-|---|---|---|---|---|
-| 1 | Agent | Criar um portfólio jornalístico de uma página, responsivo, com identidade editorial em laranja intenso, seções Sobre, Trabalhos, Habilidades e Contato; usar as imagens originais fornecidas, organizar os trabalhos nas categorias definidas e manter títulos, funções e links corretos. | Cria primeira versão do portfólio | Projeto inicial preparado fora do Copilot; registrar no VS Code conforme orientação da aula |
-| 2 | Edit | Adicionar e-mail profissional e LinkedIn na seção de contato, com links clicáveis. | Adiciona contatos profissionais | Pendente de commit no GitHub |
-| 3 | Edit | Tornar clicáveis os cards com links confirmados e incluir os arquivos finais locais necessários, sem inventar links para trabalhos que ainda não têm destino. | Adiciona destinos aos trabalhos | Pendente de commit no GitHub |
-| 4 | Edit | Revisar a versão para celular, acessibilidade, contraste, textos alternativos e funcionamento dos filtros. | Revisa responsividade e acessibilidade | Pendente de commit no GitHub |
+O portfólio foi desenvolvido com auxílio do ChatGPT, a partir de solicitações em linguagem natural. A construção envolveu a definição da identidade visual, organização dos trabalhos, inclusão de imagens originais, criação de links clicáveis e revisão da experiência de navegação.
 
-## Registro real da publicação
-Preencher após executar cada ação no VS Code:
-- Data:
-- Prompt efetivamente enviado:
-- Alterações aceitas:
-- Teste realizado:
-- Hash ou mensagem do commit:
-- Sincronizado com GitHub?:
+A publicação e as atualizações foram realizadas pela interface web do GitHub, utilizando o GitHub Pages para disponibilizar o site publicamente.
+
+Os registros abaixo descrevem as principais solicitações e ações realizadas durante o desenvolvimento. Os textos são sínteses do processo, não transcrições literais de todos os prompts.
+
+## 2. Etapas do desenvolvimento
+
+| Etapa | Ferramenta | Solicitação / ajuste | Resultado |
+|---|---|---|---|
+| 1 | ChatGPT | Criar um portfólio jornalístico de uma página, responsivo, com identidade visual em laranja intenso e seções Sobre, Trabalhos, Habilidades e Contato. Utilizar as imagens originais fornecidas. | Estrutura inicial do portfólio, identidade visual e organização dos trabalhos. |
+| 2 | ChatGPT | Incluir e-mail profissional e LinkedIn na seção de contato, com links clicáveis. | Informações de contato incorporadas ao site. |
+| 3 | ChatGPT | Organizar os trabalhos por categorias, adicionar destinos aos cards e disponibilizar arquivos e links correspondentes. | Portfólio com categorias, cards clicáveis e acesso aos trabalhos. |
+| 4 | ChatGPT e navegador | Revisar a apresentação do site, conferir a navegação, testar os links e verificar a publicação no GitHub Pages. | Site publicado e revisão visual realizada no navegador. |
+
+## 3. Registro real dos commits
+
+Os quatro commits abaixo foram realizados no repositório público do GitHub:
+
+| Ordem | Data | Mensagem do commit | Hash |
+|---|---|---|---|
+| 1 | 07/12/2026 | Add files via upload | 7343ab1 |
+| 2 | 07/12/2026 | Adiciona link para o portfólio publicado | 28190ce |
+| 3 | 07/12/2026 | Atualiza ficha de planejamento com dados da publicação | 269c5f3 |
+| 4 | 07/12/2026 | Registra revisão e testes do portfólio publicado | 2260542 |
+
+## 4. Publicação
+
+**Plataforma:** GitHub Pages
+
+**Repositório:** https://github.com/pedromorandi-netizen/Portif-lio
+
+**Endereço público:** https://pedromorandi-netizen.github.io/Portif-lio/
+
+**Status:** Publicado e acessível pelo navegador.
+
+## 5. Revisão final
+
+- [x] Identidade visual e organização das seções.
+- [x] Imagens originais utilizadas.
+- [x] Cards e links
