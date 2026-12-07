@@ -19,3 +19,6 @@ Abra `index.html` no navegador. Para publicar, envie todo o conteúdo desta past
 - Verificar permissão de uso das imagens.
 - Conferir se todos os cards e links abrem corretamente.
 - Não subir arquivos de instruções de aula ou dados pessoais de terceiros.
+## Acesse o portfólio
+
+[Visite meu portfólio digital](https://pedromorandi-netizen.github.io/Portif-lio/)
